@@ -71,3 +71,16 @@ These are *principles*, not a copy of any channel — keep your own name, palett
 | **Metaphor object** | one object = abstract idea (chain = past, stairs = progress, target = chances) | "THE PAST" weight drowning a swimmer |
 | **Counter flip** | big number grows while hero is stuck, then a different counter starts | DAYS WAITING 365 → STEPS TAKEN 8 |
 | **Compilation** | 3 mini-metaphors × 8s, shared maxim style | archery / chain / stairs |
+
+
+## Format: Chalkboard data lesson (src/chalk)
+
+- **Look:** slate `#1f2d26` with smudges + ghost writing, wooden frame, everything in chalk (grain filter).
+  Colours: chalk white for facts, **yellow** for the answer / winner, pink & red for warnings, dim for sources.
+- **Type:** Permanent Marker for titles & big numbers, Patrick Hand for labels. `CText` auto-shrinks to fit;
+  still break hooks into short lines (≤ ~18 chars) so they stay big.
+- **Motion:** text writes left→right, bars draw with hatch fill and count up, winner gets circled, scenes
+  end with an eraser wipe. Reveal rankings smallest → biggest so the answer lands last.
+- **Beat sheet:** hook (≤4 s) → comparison (10–16 s) → 1–3 big-number payoffs (5 s each) → outro question.
+- **Honesty:** real, sourced numbers only; write "approx." / "est." on screen; never rank brands on hygiene —
+  inspections grade individual stores.

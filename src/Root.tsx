@@ -20,6 +20,17 @@ import { MuteTheNoise, MUTE_THE_NOISE_DURATION } from "./shorts/mute-the-noise/M
 import { StrongFriend, STRONG_FRIEND_DURATION } from "./shorts/strong-friend/StrongFriend";
 import { GlassBalls, GLASS_BALLS_DURATION } from "./shorts/glass-balls/GlassBalls";
 import { PressureDiamond, PRESSURE_DIAMOND_DURATION } from "./shorts/pressure-diamond/PressureDiamond";
+import { FFCalories, FF_CALORIES_DURATION } from "./shorts/ff-calories/FFCalories";
+import { RonaldoMessi, RONALDO_MESSI_DURATION } from "./shorts/ronaldo-messi/RonaldoMessi";
+import { SugarDrinks, SUGAR_DRINKS_DURATION } from "./shorts/sugar-drinks/SugarDrinks";
+import { CelebMansions, CELEB_MANSIONS_DURATION } from "./shorts/celeb-mansions/CelebMansions";
+import { KitchenSecrets, KITCHEN_SECRETS_DURATION } from "./shorts/kitchen-secrets/KitchenSecrets";
+import { FollowersCountries, FOLLOWERS_COUNTRIES_DURATION } from "./shorts/followers-countries/FollowersCountries";
+import { WeirdFoods, WEIRD_FOODS_DURATION } from "./shorts/weird-foods/WeirdFoods";
+import { WatchCheapVsMillion, WATCH_DURATION } from "./shorts/watch-10-vs-10m/WatchCheapVsMillion";
+import { GiantPortions, GIANT_PORTIONS_DURATION } from "./shorts/giant-portions/GiantPortions";
+import { BillionaireDay, BILLIONAIRE_DAY_DURATION } from "./shorts/billionaire-day/BillionaireDay";
+import { FastFoodTruth, FAST_FOOD_TRUTH_DURATION, LONG } from "./shorts/fast-food-truth/FastFoodTruth";
 import { PoseSheet } from "./shorts/PoseSheet";
 import { OrbOfLight3D } from "./three/OrbOfLight3D";
 
@@ -49,6 +60,17 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="StrongFriend" component={StrongFriend} durationInFrames={STRONG_FRIEND_DURATION} {...VIDEO} />
     <Composition id="GlassBalls" component={GlassBalls} durationInFrames={GLASS_BALLS_DURATION} {...VIDEO} />
     <Composition id="PressureDiamond" component={PressureDiamond} durationInFrames={PRESSURE_DIAMOND_DURATION} {...VIDEO} />
+    <Composition id="FFCalories" component={FFCalories} durationInFrames={FF_CALORIES_DURATION} {...VIDEO} />
+    <Composition id="RonaldoMessi" component={RonaldoMessi} durationInFrames={RONALDO_MESSI_DURATION} {...VIDEO} />
+    <Composition id="SugarDrinks" component={SugarDrinks} durationInFrames={SUGAR_DRINKS_DURATION} {...VIDEO} />
+    <Composition id="CelebMansions" component={CelebMansions} durationInFrames={CELEB_MANSIONS_DURATION} {...VIDEO} />
+    <Composition id="KitchenSecrets" component={KitchenSecrets} durationInFrames={KITCHEN_SECRETS_DURATION} {...VIDEO} />
+    <Composition id="FollowersCountries" component={FollowersCountries} durationInFrames={FOLLOWERS_COUNTRIES_DURATION} {...VIDEO} />
+    <Composition id="WeirdFoods" component={WeirdFoods} durationInFrames={WEIRD_FOODS_DURATION} {...VIDEO} />
+    <Composition id="WatchCheapVsMillion" component={WatchCheapVsMillion} durationInFrames={WATCH_DURATION} {...VIDEO} />
+    <Composition id="GiantPortions" component={GiantPortions} durationInFrames={GIANT_PORTIONS_DURATION} {...VIDEO} />
+    <Composition id="BillionaireDay" component={BillionaireDay} durationInFrames={BILLIONAIRE_DAY_DURATION} {...VIDEO} />
+    <Composition id="FastFoodTruth" component={FastFoodTruth} durationInFrames={FAST_FOOD_TRUTH_DURATION} {...LONG} />
     <Still id="PoseSheet" component={PoseSheet} width={VIDEO.width} height={VIDEO.height} />
   </>
 );
