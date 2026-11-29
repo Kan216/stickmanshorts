@@ -5,6 +5,7 @@ import { PoseKey, PoseName } from "../lib/pose";
 import { Music, Sfx } from "../components/Sound";
 import { CHANNEL_NAME } from "../lib/theme";
 import { Board, ChalkDefs, ChalkLayer, CText } from "./Chalk";
+import { MARKER } from "./theme";
 import { Teacher } from "./Teacher";
 import { Expression } from "../components/Stickman";
 import "./theme";
@@ -85,7 +86,7 @@ export const ChalkVideo: React.FC<{ scenes: ChalkScene[]; music?: string; musicV
           </Sequence>
         ))}
         <TeacherTrack keys={keys} faces={faces} />
-        <CText text={CHANNEL_NAME} x={W / 2} y={H > W ? H - 92 : H - 44} size={H > W ? 24 : 20} color="dim" mode="none" opacity={0.55} />
+        <CText text={CHANNEL_NAME} x={W / 2} y={H > W ? H - 92 : H - 44} size={H > W ? 26 : 22} color="dim" mode="none" opacity={0.75} font={MARKER} />
       </ChalkLayer>
       {music && <Music file={music} volume={musicVolume} fadeIn={10} fadeOut={45} />}
     </AbsoluteFill>

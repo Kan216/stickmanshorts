@@ -9,7 +9,7 @@ export const VIDEO = {
 } as const;
 
 /** Shown in the small watermark under the ground line. */
-export const CHANNEL_NAME = "YOUR CHANNEL";
+export const CHANNEL_NAME = "Chalk Talk";
 
 /** Layout guides (px, for 720x1280). Keep text inside the safe area. */
 export const LAYOUT = {
